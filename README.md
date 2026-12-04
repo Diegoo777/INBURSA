@@ -13,5 +13,5 @@ Proyecto de análisis financiero y modelado cuantitativo sobre las acciones de *
 ## Archivos principales
 
 - `analisis_bbajio.ipynb` — Notebook completo con descarga de datos, EDA, modelos y gráficas.
-- `Reporte_Analisis_BBAJIO.docx` — Reporte detallado con portada editable, resultados y conclusiones.
+- `Reporte_Analisis_BBAJIO` — Reporte detallado con portada editable, resultados y conclusiones.
 - `bbajio_datos_yahoo.csv` / `bbajio_dataset_procesado.csv` — Series descargadas y variables procesadas.
